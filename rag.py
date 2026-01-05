@@ -57,7 +57,7 @@ def get_qa_chain():
         """
         )
 
-    ##LCEL RAG PIPELINE (THIS REPLACES create_retrieval_chain)
+    ##LCEL(LangChain Expression Language) RAG PIPELINE (THIS REPLACES create_retrieval_chain)
     qa_chain = (
         {
             "context": retriever,
