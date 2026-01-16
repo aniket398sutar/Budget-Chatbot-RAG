@@ -1,0 +1,35 @@
+2026-01-16 01:10:52,637 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 01:11:46,114 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 01:41:10,769 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 01:41:11,371 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 01:41:11,373 | INFO | Grounding verdict: PARTIALLY_SUPPORTED
+2026-01-16 02:38:51,920 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 02:38:52,840 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 02:38:52,846 | INFO | Grounding verdict: PARTIALLY_SUPPORTED
+2026-01-16 02:51:33,051 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 02:51:34,177 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 02:51:34,181 | INFO | Grounding verdict: SUPPORTED
+2026-01-16 02:53:00,091 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 02:53:01,321 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 02:53:01,327 | INFO | Grounding verdict: SUPPORTED
+2026-01-16 02:53:43,099 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 02:53:44,130 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 02:53:44,132 | INFO | Grounding verdict: PARTIALLY_SUPPORTED
+2026-01-16 02:54:26,106 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 02:54:26,925 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 02:54:26,929 | INFO | Grounding verdict: SUPPORTED
+2026-01-16 19:58:48,913 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 19:58:49,547 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 19:58:49,551 | INFO | Grounding verdict: PARTIALLY_SUPPORTED
+2026-01-16 20:21:05,202 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 20:21:05,990 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 20:21:05,992 | INFO | Grounding verdict: SUPPORTED
+2026-01-16 20:22:06,530 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 20:22:07,250 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 20:22:07,254 | INFO | Grounding verdict: UNSUPPORTED
+2026-01-16 20:22:34,568 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 20:22:35,085 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 20:22:35,087 | INFO | Grounding verdict: PARTIALLY_SUPPORTED
+2026-01-16 20:23:17,072 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 20:23:17,568 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-16 20:23:17,571 | INFO | Grounding verdict: SUPPORTED

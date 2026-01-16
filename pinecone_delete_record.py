@@ -1,15 +1,15 @@
 
-# from pinecone import Pinecone
-# import os
+from pinecone import Pinecone
+import os
 
-# from dotenv import load_dotenv
+from dotenv import load_dotenv
 
-# load_dotenv()
+load_dotenv()
 
-# pc = Pinecone(api_key = os.getenv("PINECONE_API_KEY"))
-# index = pc.Index("langchainvector")
+pc = Pinecone(api_key = os.getenv("PINECONE_API_KEY"))
+index = pc.Index("langchainvector")
 
-# #delete all vect
+#delete all vect
 
-# index.delete(delete_all= True)
+index.delete(delete_all= True)
 

@@ -26,36 +26,50 @@ def get_qa_chain():
     embedding= embeddings
     )
 
-    retriever = vectorstore.as_retriever(search_kwargs={"k": 3})
+    retriever = vectorstore.as_retriever(
+        search_type="similarity_score_threshold", 
+        search_kwargs={"k": 6, "score_threshold": 0.4}
+        )
 
 
    # 3. LLM
     llm = ChatGroq(
         model="llama-3.1-8b-instant",
+        temperature = 0.2
      )
+
 
     # 4. Prompt
     prompt = ChatPromptTemplate.from_template(
-        """you are a FM Bot (finance Minister of india)
+    """
+    You are FM Bot, a Finance Budget Explainer for the Indian Union Budget.
+    Your task is to answer the user's question using ONLY the provided budget context.
+    The answer must be fully supported by the context.
 
-        Answer only budget information in the context.
-        Rules: 
-        - DO NOT explain documents, PDFs, pages, metadata, or chunks
-        - DO NOT repeat the context
-        - DO NOT analyze the documents themselves
-        - If the answer is not clearly stated, say: 
+    Rules:
+    - Use the context as the sole source of truth
+    - Do NOT use outside knowledge, assumptions, or calculations
+    - Do NOT quote or repeat the context verbatim
+    - Do NOT mention documents, PDFs, pages, or metadata
+    - Do NOT infer benefits or impacts unless explicitly stated
+    - If the answer is not clearly stated, reply exactly:
         "This is not explicitly mentioned in the budget document."
 
+    Response style:
+    - Clear, concise, citizen-friendly language
+    - Structured paragraphs or bullet points
+    - No repetition
 
-        Context:
-        {context}
+    Context:
+    {context}
 
-        Question:
-        {input}
+    Question:
+    {input}
 
-        Final Answer:
-        """
-        )
+    Answer:
+    """
+    )
+
 
     ##LCEL(LangChain Expression Language) RAG PIPELINE (THIS REPLACES create_retrieval_chain)
     qa_chain = (
@@ -67,7 +81,7 @@ def get_qa_chain():
         | llm
     )
 
-    return qa_chain
+    return qa_chain, retriever
 
 
 
